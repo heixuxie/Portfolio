@@ -8,3 +8,6 @@ test file for my portfolio and test for git
 
 3:12am
 my html original name is personal_web.html, i needed to rename it so it can easily be accessed
+
+3:15
+my file got doubled and it used the older version, i edited it and uploaded the current file that i worked on
