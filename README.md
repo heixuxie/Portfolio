@@ -15,3 +15,6 @@ my file got doubled and it used the older version, i edited it and uploaded the 
 3:34am
 there's a lot to fix, especially the uploading part [queued]
 
+3:54am
+all done, now im editing it in my phone, fixing a little bit and continue again later 
+
