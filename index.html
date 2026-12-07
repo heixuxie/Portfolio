@@ -2,13 +2,14 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>My Personal Website</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Justine John Eiman | Personal Website</title>
     <link rel="stylesheet" href="personal.css">
 </head>
 <body>
 
-    <header class="header">
-        <h1>My Portfolio</h1>
+    <header>
+        <h2 class="logo">JUSTINE JOHN F. EIMAN<span>.</span></h2>
 
         <nav>
             <a href="#about">About</a>
@@ -21,138 +22,120 @@
 
     <main>
 
-        <section class="hero" id="home">
-            <div class="hero-content">
-                <p class="subtitle">WELCOME TO MY WEBSITE</p>
-                <h2>Hello, I'm Jin.</h2>
-                <p>
-                    A student, aspiring programmer, and someone
-                    who enjoys learning new things.
-                </p>
-                <a href="#about" class="main-button">Discover More</a>
+        <section class="mainsec1" id="home">
+            <div class="mainsec1-text">
+                <p class="mainsec2">A LITTLE INTRODUCTION</p>
+                <h1>Welcome to<br><span>my portfolio.</span></h1>
+                <p>I'm Justine you can call me Jin, a student who enjoys learning, creating, and exploring.</p>
+                <a class="main-button" href="#about">Get to know me →</a>
             </div>
 
-            <div class="slider">
+            <div class="sldr">
                 <input type="radio" name="slide" id="slide1" checked>
                 <input type="radio" name="slide" id="slide2">
                 <input type="radio" name="slide" id="slide3">
 
-                <div class="slider-window">
+                <div class="sldr-window">
                     <div class="slides">
 
                         <div class="slide">
-                            <h3>About Me</h3>
-                            <p>Get to know a little about me.</p>
-                            <a href="#about">Learn More</a>
+                            <div class="slide-image">
+                                <span>
+                                    <img src="Portfolio(unfinished)/2.gif" alt="reset ko lang kung way nag load">
+                                </span>
+                            </div>
+                            <h2>About Me</h2>
+                            <p>Get to know Me.</p>
+                            <a href="#about">Explore →</a>
                         </div>
 
                         <div class="slide">
-                            <h3>My Interests</h3>
-                            <p>Explore the things I enjoy.</p>
-                            <a href="#interests">Explore</a>
+                            <div class="slide-image purple">
+                                <span>
+                                    <img src="Portfolio(unfinished)/8.gif" alt="mlep">
+                                </span>
+                            </div>
+                            <h2>My Interests</h2>
+                            <p>Things I enjoy doing.</p>
+                            <a href="#interests">Explore →</a>
                         </div>
 
                         <div class="slide">
-                            <h3>My Skills</h3>
-                            <p>See what I have been learning.</p>
-                            <a href="#skills">View Skills</a>
+                            <div class="slide-image blue">
+                                <span>
+                                    <img src="Portfolio(unfinished)/1.gif" alt="reset ko lang kung way nag load">
+                                </span>
+                            </div>
+                            <h2>My Skills</h2>
+                            <p>Things I'm learning.</p>
+                            <a href="#skills">Explore →</a>
                         </div>
-
                     </div>
                 </div>
 
-                <div class="slider-controls">
-                    <label for="slide1" aria-label="Show slide 1"></label>
-                    <label for="slide2" aria-label="Show slide 2"></label>
-                    <label for="slide3" aria-label="Show slide 3"></label>
+                <div class="sldr-controls">
+                    <label for="slide1">01</label>
+                    <label for="slide2">02</label>
+                    <label for="slide3">03</label>
                 </div>
             </div>
         </section>
 
-        <section class="about section" id="about">
-            <div class="about-image">
-                <img src="images/profile.jpg" alt="My profile photo">
-            </div>
+        <section class="cont-sec" id="about">
+            <p class="mainsec2">GET TO KNOW ME</p>
+            <h2>About Me</h2>
 
             <div class="about-content">
-                <p class="subtitle">GET TO KNOW ME</p>
-                <h2>About Me</h2>
-                <p>
-                    My name is Justine but you can call me Jin. I am a student who studies and enjoy's
-                    exploring technology, programming, creativity,
-                    and learning new skills.
-                </p>
-                <p>
-                    If there are things that makes you unmotivated, find something fun as reason to be motivated.
-                </p>
+                <img src="Portfolio(unfinished)\6.jpg" alt="picture ko na di, di man ni japon mag gwa hehe">
+
+                <div>
+                    <h3>I'm Jin Eiman.</h3>
+                    <p>
+                        I'm a student who enjoys discovering new things and
+                        developing new skills. I have an interest in technology,
+                        creativity, and learning through experience.
+                    </p>
+                    <p>
+                        I believe that every experience is an opportunity to
+                        improve, grow, and understand the world better.
+                    </p>
+                </div>
             </div>
         </section>
 
-        <section class="interests section" id="interests">
-            <div class="section-heading">
-                <p class="subtitle">WHAT I ENJOY</p>
-                <h2>My Interests</h2>
-            </div>
+        <section class="cont-sec alternate" id="interests">
+            <p class="mainsec2">WHAT I ENJOY</p>
+            <h2>My Interests</h2>
 
             <div class="interest-grid">
-                <article class="interest-card">
+                <div class="preferko">
                     <h3>Programming</h3>
-                    <p>
-                        Exploring programming languages and
-                        understanding how software works.
-                    </p>
-                </article>
+                    <p>Exploring code, solving problems, and creating useful projects for my portfolio.</p>
+                </div>
 
-                <article class="interest-card">
+                <div class="preferko">
                     <h3>Art</h3>
-                    <p>
-                        Expressing ideas and creativity through
-                        different forms of art.
-                    </p>
-                </article>
+                    <p>Expressing my emotions and ideas through creativity and visual design.</p>
+                </div>
 
-                <article class="interest-card">
+                <div class="preferko">
                     <h3>Music</h3>
-                    <p>
-                        Enjoying music and learning about
-                        musical instruments.
-                    </p>
-                </article>
+                    <p>Enjoying music and exploring different instruments while also producing.</p>
+                </div>
 
-                <article class="interest-card">
-                    <h3>Writing</h3>
-                    <p>
-                        Developing stories, exploring ideas,
-                        and expressing thoughts through writing.
-                    </p>
-                </article>
-
-                <article class="interest-card">
-                    <h3>Cycling</h3>
-                    <p>
-                        Enjoying outdoor activities and
-                        exploring different places.
-                    </p>
-                </article>
-
-                <article class="interest-card">
-                    <h3>Technology</h3>
-                    <p>
-                        Learning about computers, hardware,
-                        and how technology works.
-                    </p>
-                </article>
+                <div class="preferko">
+                    <h3>Biking & Writing</h3>
+                    <p>Exploring places, expressing thoughts, and creating stories.</p>
+                </div>
             </div>
         </section>
 
-        <section class="skills section" id="skills">
-            <div class="section-heading">
-                <p class="subtitle">WHAT I'VE LEARNED</p>
-                <h2>My Skills</h2>
-            </div>
+        <section class="cont-sec" id="skills">
+            <p class="mainsec2">WHAT I'M LEARNING</p>
+            <h2>Skills & Technologies</h2>
 
-            <div class="skill-list">
-                <span>HTML</span>
+            <div class="skills">
+                <span>HTML5</span>
                 <span>CSS</span>
                 <span>Python</span>
                 <span>JavaScript</span>
@@ -161,61 +144,41 @@
             </div>
         </section>
 
-        <section class="places section" id="places">
-            <div class="section-heading">
-                <p class="subtitle">PLACES I WANT TO EXPLORE</p>
-                <h2>Places to Visit</h2>
-            </div>
+        <section class="cont-sec alternate" id="places">
+            <p class="mainsec2">PLACES ON MY LIST</p>
+            <h2>Places I'd Like to Visit</h2>
 
-            <div class="place-grid">
-                <article class="place-card">
-                    <div class="place-image">
-                        <img src="images/place1.jpg" alt="A beautiful mountain landscape" loading="lazy">
-                    </div>
-                    <h3>Mountains</h3>
-                    <p>A peaceful place surrounded by nature.</p>
-                </article>
+            <div class="places-grid">
 
-                <article class="place-card">
-                    <div class="place-image">
-                        <img src="images/place2.jpg" alt="A scenic beach" loading="lazy">
-                    </div>
-                    <h3>Beaches</h3>
-                    <p>A place to relax and enjoy the ocean.</p>
-                </article>
+                <div class="favplace st">
+                    <h3>South Korea</h3>
+                    <p>Would also love to visits because of their Artwork and Painter style especially Kim Jung Gi.</p>
+                </div>
 
-                <article class="place-card">
-                    <div class="place-image">
-                        <img src="images/place3.jpg" alt="A city skyline" loading="lazy">
-                    </div>
-                    <h3>Cities</h3>
-                    <p>Exploring different environments and cultures.</p>
-                </article>
+                <div class="favplace jap">
+                    <h3>Japan</h3>
+                    <p>A place I'd love to explore and because of it's culture also.</p>
+                </div>
+
+                <div class="favplace ice">
+                    <h3>Iceland</h3>
+                    <p>A place in where i want to live, it's the most peaceful place in the world for me so yeah.</p>
+                </div>
             </div>
         </section>
 
-        <section class="gallery section" id="gallery">
-            <div class="section-heading">
-                <p class="subtitle">A COLLECTION OF MOMENTS</p>
-                <h2>My Gallery</h2>
-            </div>
+        <section class="cont-sec" id="gallery">
+            <p class="mainsec2">A FEW MOMENTS</p>
+            <h2>My Gallery</h2>
 
             <div class="gallery-grid">
-                <img src="images/photo1.jpg" alt="Gallery photograph one" loading="lazy">
-                <img src="images/photo2.jpg" alt="Gallery photograph two" loading="lazy">
-                <img src="images/profile.jpg" alt="My profile photograph" loading="lazy">
-            </div>
         </section>
 
     </main>
 
-    <footer class="footer">
-        <h2>Thanks for Visiting!</h2><br>
-        <p>For more information, please contact me:</p>
-        <a href="www.facebook.com/moriko0830">Facebook |</a>
-        <a href="www.instagram.com/slpngjin">Instagram</a>
-        <p>Created by Eiman | Personal Website</p>
-        <a href="#home">Back to Top ↑</a>
+    <footer>
+        <p>2026 Jin Eiman.</p>
+        <a href="#home">Back to top ↑</a>
     </footer>
 
 </body>
